@@ -1,0 +1,3644 @@
+{
+ "count": 12,
+ "interval_s": 25.0,
+ "runs": [
+  {
+   "run": 1,
+   "time": "2026-12-10T14:40:48",
+   "duration_s": 4.14,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "34:5f:45:xx:xx:xx",
+       "bssid_id": 8329998,
+       "signal": 45,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11g",
+       "h2e": ""
+      },
+      {
+       "bssid": "8e:51:09:xx:xx:xx",
+       "bssid_id": 12008645,
+       "signal": 77,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 82,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 80,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-01",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "74:4d:28:xx:xx:xx",
+       "bssid_id": 12580484,
+       "signal": 36,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 78,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 78,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 77,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 1371079,
+       "signal": 42,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 4546529,
+       "signal": 76,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 72,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 66,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-13",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 1139905,
+       "signal": 9,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      },
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 2516765,
+       "signal": 63,
+       "channel": 8,
+       "band": "2,4 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-19",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "e2:85:4d:xx:xx:xx",
+       "bssid_id": 4813140,
+       "signal": 54,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "22:e1:5d:xx:xx:xx",
+       "bssid_id": 9038119,
+       "signal": 39,
+       "channel": 10,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      },
+      {
+       "bssid": "22:e1:5d:xx:xx:xx",
+       "bssid_id": 13025834,
+       "signal": 39,
+       "channel": 10,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      },
+      {
+       "bssid": "56:78:f0:xx:xx:xx",
+       "bssid_id": 4252880,
+       "signal": 51,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 48,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "time": "2026-12-10T14:41:17",
+   "duration_s": 4.1,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "34:5f:45:xx:xx:xx",
+       "bssid_id": 8329998,
+       "signal": 24,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11g",
+       "h2e": ""
+      },
+      {
+       "bssid": "8e:51:09:xx:xx:xx",
+       "bssid_id": 12008645,
+       "signal": 54,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 79,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 79,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-03",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "20:e1:5d:xx:xx:xx",
+       "bssid_id": 2540325,
+       "signal": 45,
+       "channel": 10,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-01",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "74:4d:28:xx:xx:xx",
+       "bssid_id": 12580484,
+       "signal": 27,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 1163220,
+       "signal": 79,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 78,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 76,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 72,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 60,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 54,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-13",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 2516765,
+       "signal": 51,
+       "channel": 8,
+       "band": "2,4 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 1371079,
+       "signal": 42,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-19",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "e2:85:4d:xx:xx:xx",
+       "bssid_id": 4813140,
+       "signal": 39,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 36,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "time": "2026-12-10T14:41:46",
+   "duration_s": 4.1,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "8e:51:09:xx:xx:xx",
+       "bssid_id": 12008645,
+       "signal": 75,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 80,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 79,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 78,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 1371079,
+       "signal": 45,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 4546529,
+       "signal": 77,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 77,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 69,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 57,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-01",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 3616431,
+       "signal": 57,
+       "channel": 12,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 57,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "56:78:f0:xx:xx:xx",
+       "bssid_id": 4252880,
+       "signal": 36,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "22:3a:eb:xx:xx:xx",
+       "bssid_id": 8647158,
+       "signal": 54,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-19",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "e2:85:4d:xx:xx:xx",
+       "bssid_id": 4813140,
+       "signal": 54,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-13",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 2516765,
+       "signal": 48,
+       "channel": 8,
+       "band": "2,4 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-22",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "1e:50:67:xx:xx:xx",
+       "bssid_id": 3158660,
+       "signal": 36,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 33,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-20",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "ce:0e:fd:xx:xx:xx",
+       "bssid_id": 6314815,
+       "signal": 24,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 4,
+   "time": "2026-12-10T14:42:15",
+   "duration_s": 4.09,
+   "networks": [
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 79,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 79,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 72,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 72,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 66,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-13",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 2516765,
+       "signal": 54,
+       "channel": 8,
+       "band": "2,4 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 51,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-19",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "e2:85:4d:xx:xx:xx",
+       "bssid_id": 4813140,
+       "signal": 48,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-15",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c0:25:2f:xx:xx:xx",
+       "bssid_id": 10981677,
+       "signal": 30,
+       "channel": 2,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "56:78:f0:xx:xx:xx",
+       "bssid_id": 4252880,
+       "signal": 30,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "22:e1:5d:xx:xx:xx",
+       "bssid_id": 13025834,
+       "signal": 30,
+       "channel": 10,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 27,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 5,
+   "time": "2026-12-10T14:42:45",
+   "duration_s": 4.09,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "8e:51:09:xx:xx:xx",
+       "bssid_id": 12008645,
+       "signal": 51,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 80,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 79,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 1371079,
+       "signal": 60,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 4546529,
+       "signal": 77,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 77,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 76,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 66,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 66,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 48,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 39,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 6,
+   "time": "2026-12-10T14:43:14",
+   "duration_s": 4.1,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "34:5f:45:xx:xx:xx",
+       "bssid_id": 8329998,
+       "signal": 39,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11g",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 80,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 80,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 76,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 76,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 4546529,
+       "signal": 76,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 63,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 54,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-13",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 2516765,
+       "signal": 51,
+       "channel": 8,
+       "band": "2,4 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-19",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "e2:85:4d:xx:xx:xx",
+       "bssid_id": 4813140,
+       "signal": 48,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "56:78:f0:xx:xx:xx",
+       "bssid_id": 4252880,
+       "signal": 39,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 33,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-20",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "ce:0e:fd:xx:xx:xx",
+       "bssid_id": 6314815,
+       "signal": 30,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 7,
+   "time": "2026-12-10T14:43:43",
+   "duration_s": 4.09,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "8e:51:09:xx:xx:xx",
+       "bssid_id": 12008645,
+       "signal": 66,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 81,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 78,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "22:3a:eb:xx:xx:xx",
+       "bssid_id": 8647158,
+       "signal": 45,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 1163220,
+       "signal": 78,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 76,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 76,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 1371079,
+       "signal": 45,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 4546529,
+       "signal": 72,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 72,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 66,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 39,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 36,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 8,
+   "time": "2026-12-10T14:44:12",
+   "duration_s": 4.09,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "34:5f:45:xx:xx:xx",
+       "bssid_id": 8329998,
+       "signal": 45,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11g",
+       "h2e": ""
+      },
+      {
+       "bssid": "8e:51:09:xx:xx:xx",
+       "bssid_id": 12008645,
+       "signal": 66,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 80,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 79,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 78,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 77,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "56:78:f0:xx:xx:xx",
+       "bssid_id": 4252880,
+       "signal": 69,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "22:3a:eb:xx:xx:xx",
+       "bssid_id": 8647158,
+       "signal": 72,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 69,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-13",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 1139905,
+       "signal": 12,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      },
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 2516765,
+       "signal": 63,
+       "channel": 8,
+       "band": "2,4 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 63,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 1371079,
+       "signal": 60,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-19",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "e2:85:4d:xx:xx:xx",
+       "bssid_id": 4813140,
+       "signal": 48,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 42,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-05",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "44:65:7f:xx:xx:xx",
+       "bssid_id": 4251463,
+       "signal": 30,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 9,
+   "time": "2026-12-10T14:44:41",
+   "duration_s": 4.1,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "34:5f:45:xx:xx:xx",
+       "bssid_id": 8329998,
+       "signal": 48,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11g",
+       "h2e": ""
+      },
+      {
+       "bssid": "8e:51:09:xx:xx:xx",
+       "bssid_id": 12008645,
+       "signal": 77,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 81,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 80,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "56:78:f0:xx:xx:xx",
+       "bssid_id": 4252880,
+       "signal": 42,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 1163220,
+       "signal": 80,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 78,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 78,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 1371079,
+       "signal": 51,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 4546529,
+       "signal": 77,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 76,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 69,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-13",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 1139905,
+       "signal": 9,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      },
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 2516765,
+       "signal": 66,
+       "channel": 8,
+       "band": "2,4 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-01",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 3616431,
+       "signal": 60,
+       "channel": 12,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 57,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 39,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-01_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 5084407,
+       "signal": 12,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 10,
+   "time": "2026-12-10T14:45:10",
+   "duration_s": 4.11,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "34:5f:45:xx:xx:xx",
+       "bssid_id": 8329998,
+       "signal": 42,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11g",
+       "h2e": ""
+      },
+      {
+       "bssid": "8e:51:09:xx:xx:xx",
+       "bssid_id": 12008645,
+       "signal": 77,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 81,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 80,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-03",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "20:e1:5d:xx:xx:xx",
+       "bssid_id": 2540325,
+       "signal": 36,
+       "channel": 10,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 79,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 78,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 77,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 1371079,
+       "signal": 45,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 4546529,
+       "signal": 76,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-01",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 3616431,
+       "signal": 66,
+       "channel": 12,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 66,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 60,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "22:e1:5d:xx:xx:xx",
+       "bssid_id": 13025834,
+       "signal": 30,
+       "channel": 10,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      },
+      {
+       "bssid": "56:78:f0:xx:xx:xx",
+       "bssid_id": 4252880,
+       "signal": 45,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-19",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "e2:85:4d:xx:xx:xx",
+       "bssid_id": 4813140,
+       "signal": 45,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 42,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-04_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 7027896,
+       "signal": 27,
+       "channel": 2,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-17",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "dc:a7:06:xx:xx:xx",
+       "bssid_id": 4648224,
+       "signal": 21,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-01_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 5084407,
+       "signal": 5,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 11,
+   "time": "2026-12-10T14:45:39",
+   "duration_s": 4.1,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "34:5f:45:xx:xx:xx",
+       "bssid_id": 8329998,
+       "signal": 42,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11g",
+       "h2e": ""
+      },
+      {
+       "bssid": "8e:51:09:xx:xx:xx",
+       "bssid_id": 12008645,
+       "signal": 76,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 80,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 80,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 1163220,
+       "signal": 81,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 78,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 78,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 77,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 1371079,
+       "signal": 51,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 4546529,
+       "signal": 76,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-13",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 2516765,
+       "signal": 75,
+       "channel": 8,
+       "band": "2,4 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-01",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 3616431,
+       "signal": 72,
+       "channel": 12,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 72,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 63,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-19",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "e2:85:4d:xx:xx:xx",
+       "bssid_id": 4813140,
+       "signal": 51,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 42,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-03",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "b4:0f:3b:xx:xx:xx",
+       "bssid_id": 10147284,
+       "signal": 39,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-05_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 15594235,
+       "signal": 36,
+       "channel": 10,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-01_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 5084407,
+       "signal": 21,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "run": 12,
+   "time": "2026-12-10T14:46:08",
+   "duration_s": 4.11,
+   "networks": [
+    {
+     "ssid": "",
+     "auth": "Открыть",
+     "encryption": "Нет",
+     "protocol": "open",
+     "score": 90,
+     "level": "critical",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "34:5f:45:xx:xx:xx",
+       "bssid_id": 8329998,
+       "signal": 45,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11g",
+       "h2e": ""
+      },
+      {
+       "bssid": "8e:51:09:xx:xx:xx",
+       "bssid_id": 12008645,
+       "signal": 77,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:fb:17:xx:xx:xx",
+       "bssid_id": 12867874,
+       "signal": 81,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "FACTORY-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 50,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "94:f9:17:xx:xx:xx",
+       "bssid_id": 9311834,
+       "signal": 80,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_2.4G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 6184393,
+       "signal": 78,
+       "channel": 6,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-09",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 1371079,
+       "signal": 42,
+       "channel": 36,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      },
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 4546529,
+       "signal": 77,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-02",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "c4:27:95:xx:xx:xx",
+       "bssid_id": 6990245,
+       "signal": 77,
+       "channel": 1,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-13",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "5c:62:8b:xx:xx:xx",
+       "bssid_id": 2516765,
+       "signal": 77,
+       "channel": 8,
+       "band": "2,4 ГГц",
+       "radio": "802.11ac",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-12",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 12850326,
+       "signal": 76,
+       "channel": 3,
+       "band": "2,4 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 4,
+     "aps": [
+      {
+       "bssid": "56:78:f0:xx:xx:xx",
+       "bssid_id": 4252880,
+       "signal": 69,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "4c:f2:bf:xx:xx:xx",
+       "bssid_id": 9794109,
+       "signal": 69,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-01",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:98:d8:xx:xx:xx",
+       "bssid_id": 3616431,
+       "signal": 63,
+       "channel": 12,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-10_5G",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "20:3a:eb:xx:xx:xx",
+       "bssid_id": 1721197,
+       "signal": 57,
+       "channel": 48,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-19",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "e2:85:4d:xx:xx:xx",
+       "bssid_id": 4813140,
+       "signal": 51,
+       "channel": 11,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-08",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "54:78:f0:xx:xx:xx",
+       "bssid_id": 14825408,
+       "signal": 45,
+       "channel": 40,
+       "band": "5 ГГц",
+       "radio": "802.11ax",
+       "h2e": ""
+      }
+     ]
+    },
+    {
+     "ssid": "SSID-03",
+     "auth": "WPA2-Personal",
+     "encryption": "CCMP",
+     "protocol": "wpa2-psk",
+     "score": 45,
+     "level": "medium",
+     "issues": 3,
+     "aps": [
+      {
+       "bssid": "b4:0f:3b:xx:xx:xx",
+       "bssid_id": 10147284,
+       "signal": 27,
+       "channel": 4,
+       "band": "2,4 ГГц",
+       "radio": "802.11n",
+       "h2e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

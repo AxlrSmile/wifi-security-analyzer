@@ -1,0 +1,1778 @@
+{
+ "main_file": "method_comparison_20261210_1545.json",
+ "main_started": "2026-12-10T15:29:27",
+ "main_finished": "2026-12-10T15:45:19",
+ "interval_s": 20.0,
+ "scans_per_series": 12,
+ "pauses": [
+  4.0,
+  8.0,
+  12.0
+ ],
+ "field": {
+  "scans_total": 36,
+  "unique_bssids": 38,
+  "unique_networks": 36,
+  "hidden_bssids": 7,
+  "bssids_24": 28,
+  "bssids_5": 10,
+  "protocols": {
+   "wpa2-psk": {
+    "k": 33,
+    "n": 36,
+    "pct": 91.7,
+    "lo": 78.2,
+    "hi": 97.1
+   },
+   "open": {
+    "k": 3,
+    "n": 36,
+    "pct": 8.3,
+    "lo": 2.9,
+    "hi": 21.8
+   }
+  },
+  "wpa3_any": {
+   "k": 0,
+   "n": 36,
+   "pct": 0.0,
+   "lo": 0,
+   "hi": 9.6
+  },
+  "legacy": {
+   "k": 0,
+   "n": 36,
+   "pct": 0.0,
+   "lo": 0,
+   "hi": 9.6
+  },
+  "levels": {
+   "critical": 3,
+   "high": 0,
+   "medium": 33,
+   "low": 0
+  },
+  "radios_ax": 14,
+  "default_names": 5,
+  "wps_networks": {
+   "k": 13,
+   "n": 36,
+   "pct": 36.1,
+   "lo": 22.5,
+   "hi": 52.4
+  },
+  "wps_bssids": 13,
+  "rsn_bssids": 35,
+  "pmf": {
+   "none": 30,
+   "capable": 5,
+   "required": 0
+  },
+  "pmf_none_pct": 85.7,
+  "mixed_tkip_bssids": 6,
+  "ch24": {
+   "1": 6,
+   "2": 1,
+   "3": 3,
+   "4": 2,
+   "5": 1,
+   "6": 4,
+   "8": 2,
+   "10": 3,
+   "11": 5,
+   "12": 1
+  },
+  "ch5": {
+   "36": 5,
+   "40": 3,
+   "48": 2
+  },
+  "overlap_24": {
+   "k": 13,
+   "n": 28,
+   "pct": 46.4
+  },
+  "score_values": {
+   "45": 18,
+   "50": 12,
+   "55": 3,
+   "90": 3
+  },
+  "own": {
+   "ssid": "FACTORY-02",
+   "hidden": false,
+   "protocol": "wpa2-psk",
+   "score": 50,
+   "level": "medium",
+   "aps": 1,
+   "channels": [
+    11
+   ],
+   "radios": [
+    "802.11ax"
+   ],
+   "signal": 80,
+   "seen": 36,
+   "wps": false,
+   "pmf": "none",
+   "default_name": true,
+   "own": true
+  },
+  "own_family": [
+   {
+    "ssid": "FACTORY-02_5G",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 55,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     36
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 81,
+    "seen": 36,
+    "wps": true,
+    "pmf": "none",
+    "default_name": true,
+    "own": false
+   },
+   {
+    "ssid": "FACTORY-02",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     11
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 80,
+    "seen": 36,
+    "wps": false,
+    "pmf": "none",
+    "default_name": true,
+    "own": true
+   }
+  ],
+  "det_signal": {
+   "spearman": 0.77,
+   "p": 0.0002,
+   "stable_n": 19,
+   "rare_n": 19,
+   "stable_signal": 59.6,
+   "rare_signal": 33.1,
+   "mw_p": 0.00054
+  },
+  "table": [
+   {
+    "ssid": "",
+    "hidden": true,
+    "protocol": "open",
+    "score": 90,
+    "level": "critical",
+    "aps": 1,
+    "channels": [
+     6
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 76,
+    "seen": 30,
+    "wps": false,
+    "pmf": "",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "",
+    "hidden": true,
+    "protocol": "open",
+    "score": 90,
+    "level": "critical",
+    "aps": 1,
+    "channels": [
+     1
+    ],
+    "radios": [
+     "802.11g"
+    ],
+    "signal": 55,
+    "seen": 28,
+    "wps": false,
+    "pmf": "",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-18",
+    "hidden": false,
+    "protocol": "open",
+    "score": 90,
+    "level": "critical",
+    "aps": 1,
+    "channels": [
+     36
+    ],
+    "radios": [
+     "802.11ac"
+    ],
+    "signal": 5,
+    "seen": 1,
+    "wps": false,
+    "pmf": "",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "FACTORY-02_5G",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 55,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     36
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 81,
+    "seen": 36,
+    "wps": true,
+    "pmf": "none",
+    "default_name": true,
+    "own": false
+   },
+   {
+    "ssid": "FACTORY-03",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 55,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     10
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 37,
+    "seen": 11,
+    "wps": true,
+    "pmf": "none",
+    "default_name": true,
+    "own": false
+   },
+   {
+    "ssid": "FACTORY-01",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 55,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     6
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 35,
+    "seen": 27,
+    "wps": true,
+    "pmf": "none",
+    "default_name": true,
+    "own": false
+   },
+   {
+    "ssid": "FACTORY-02",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     11
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 80,
+    "seen": 36,
+    "wps": false,
+    "pmf": "none",
+    "default_name": true,
+    "own": true
+   },
+   {
+    "ssid": "SSID-10_2.4G",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     5
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 79,
+    "seen": 36,
+    "wps": true,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-12",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     3
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 78,
+    "seen": 36,
+    "wps": true,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-10_5G",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     48
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 58,
+    "seen": 35,
+    "wps": true,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-04_5G",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     2
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 50,
+    "seen": 25,
+    "wps": true,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-08",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     40
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 46,
+    "seen": 34,
+    "wps": true,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "FACTORY-04",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     11
+    ],
+    "radios": [
+     "802.11ac"
+    ],
+    "signal": 42,
+    "seen": 1,
+    "wps": false,
+    "pmf": "none",
+    "default_name": true,
+    "own": false
+   },
+   {
+    "ssid": "SSID-15",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     3
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 33,
+    "seen": 12,
+    "wps": true,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-14",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     6
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 33,
+    "seen": 6,
+    "wps": true,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-17",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     6
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 29,
+    "seen": 5,
+    "wps": true,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-07",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     4
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 24,
+    "seen": 1,
+    "wps": true,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-06",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 50,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     1
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 20,
+    "seen": 3,
+    "wps": true,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "",
+    "hidden": true,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     36
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 81,
+    "seen": 15,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-09",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 2,
+    "channels": [
+     4,
+     36
+    ],
+    "radios": [
+     "802.11ax",
+     "802.11n"
+    ],
+    "signal": 64.5,
+    "seen": 34,
+    "wps": false,
+    "pmf": "capable",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-02",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     1
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 76,
+    "seen": 36,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-13",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 2,
+    "channels": [
+     8,
+     40
+    ],
+    "radios": [
+     "802.11ac"
+    ],
+    "signal": 40.5,
+    "seen": 35,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-19",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     11
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 64,
+    "seen": 34,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-10",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     11
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 63,
+    "seen": 32,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-01",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     12
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 61,
+    "seen": 24,
+    "wps": false,
+    "pmf": "capable",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "",
+    "hidden": true,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     48
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 59,
+    "seen": 14,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "",
+    "hidden": true,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     40
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 52,
+    "seen": 17,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "",
+    "hidden": true,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     10
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 35,
+    "seen": 7,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "",
+    "hidden": true,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     10
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 35,
+    "seen": 7,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-04",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     11
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 27,
+    "seen": 1,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-05",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     1
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 25,
+    "seen": 7,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-03",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     8
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 24,
+    "seen": 14,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-21",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     1
+    ],
+    "radios": [
+     "802.11g"
+    ],
+    "signal": 24,
+    "seen": 2,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-01_5G",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     36
+    ],
+    "radios": [
+     "802.11ax"
+    ],
+    "signal": 21,
+    "seen": 22,
+    "wps": false,
+    "pmf": "capable",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-11",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     1
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 21,
+    "seen": 1,
+    "wps": false,
+    "pmf": "capable",
+    "default_name": false,
+    "own": false
+   },
+   {
+    "ssid": "SSID-16",
+    "hidden": false,
+    "protocol": "wpa2-psk",
+    "score": 45,
+    "level": "medium",
+    "aps": 1,
+    "channels": [
+     3
+    ],
+    "radios": [
+     "802.11n"
+    ],
+    "signal": 21,
+    "seen": 2,
+    "wps": false,
+    "pmf": "none",
+    "default_name": false,
+    "own": false
+   }
+  ]
+ },
+ "e2": {
+  "series": [
+   {
+    "pause_s": 4.0,
+    "scans": 12,
+    "union": 33,
+    "stable": 21,
+    "complete_s": [
+     2.319,
+     2.32,
+     2.398,
+     2.443,
+     2.345,
+     2.319,
+     2.379,
+     2.414,
+     2.379,
+     2.4,
+     2.46,
+     2.443
+    ],
+    "api_event": {
+     "stable_mean": 84.5,
+     "stable_min": 61.9,
+     "union_mean": 61.4,
+     "count_mean": 20.2
+    },
+    "api_pause": {
+     "stable_mean": 84.5,
+     "stable_min": 61.9,
+     "union_mean": 61.4,
+     "count_mean": 20.2
+    },
+    "netsh": {
+     "stable_mean": 84.5,
+     "stable_min": 61.9,
+     "union_mean": 61.4,
+     "count_mean": 20.2
+    }
+   },
+   {
+    "pause_s": 8.0,
+    "scans": 12,
+    "union": 33,
+    "stable": 21,
+    "complete_s": [
+     2.42,
+     2.425,
+     2.3,
+     2.393,
+     2.437,
+     2.424,
+     2.305,
+     2.427,
+     2.394,
+     2.449,
+     2.314,
+     2.439
+    ],
+    "api_event": {
+     "stable_mean": 83.3,
+     "stable_min": 66.7,
+     "union_mean": 59.6,
+     "count_mean": 19.7
+    },
+    "api_pause": {
+     "stable_mean": 83.3,
+     "stable_min": 66.7,
+     "union_mean": 59.6,
+     "count_mean": 19.7
+    },
+    "netsh": {
+     "stable_mean": 83.3,
+     "stable_min": 66.7,
+     "union_mean": 59.6,
+     "count_mean": 19.7
+    }
+   },
+   {
+    "pause_s": 12.0,
+    "scans": 12,
+    "union": 32,
+    "stable": 21,
+    "complete_s": [
+     2.416,
+     2.249,
+     2.401,
+     2.31,
+     2.312,
+     2.358,
+     2.286,
+     2.375,
+     2.312,
+     2.467,
+     2.355,
+     2.258
+    ],
+    "api_event": {
+     "stable_mean": 87.3,
+     "stable_min": 71.4,
+     "union_mean": 65.4,
+     "count_mean": 20.9
+    },
+    "api_pause": {
+     "stable_mean": 87.3,
+     "stable_min": 71.4,
+     "union_mean": 65.4,
+     "count_mean": 20.9
+    },
+    "netsh": {
+     "stable_mean": 87.3,
+     "stable_min": 71.4,
+     "union_mean": 65.4,
+     "count_mean": 20.9
+    }
+   }
+  ],
+  "scan_complete_mean": 2.37,
+  "scan_complete_max": 2.47,
+  "scan_complete_n": 36
+ },
+ "e1": {
+  "scans": 36,
+  "own_channel": 11,
+  "best_counts": {
+   "11": 28,
+   "1": 8
+  },
+  "top": 11,
+  "top_share": 77.8,
+  "mean": {
+   "1": 2.5,
+   "6": 2.96,
+   "11": 2.04
+  },
+  "sd": {
+   "1": 0.4,
+   "6": 0.44,
+   "11": 0.44
+  },
+  "mean_with_own": {
+   "1": 2.5,
+   "6": 2.96,
+   "11": 2.83
+  },
+  "gap": 0.46,
+  "gain_vs_own": 0.0,
+  "go": true
+ },
+ "pilot": {
+  "file": "scan_series_20261210_1446.json",
+  "first": "2026-12-10T14:40:48",
+  "last": "2026-12-10T14:46:08",
+  "scans": 12,
+  "interval_s": 25.0,
+  "networks_mean": 13.8,
+  "networks_sd": 2.3,
+  "aps_mean": 16,
+  "aps_sd": 3.0,
+  "unique_bssids": 32,
+  "stable_bssids": 15,
+  "stable_completeness": 86.7,
+  "union_completeness": 50.0,
+  "hidden_grouped_entries": 14,
+  "e1_best_without_own": {
+   "1": 4,
+   "11": 7,
+   "6": 1
+  }
+ },
+ "passwords": {
+  "rows": [
+   {
+    "category": "Танымал пароль",
+    "example": "12345678",
+    "length": "8",
+    "pool": "10",
+    "bits": "8.0",
+    "verdict": "Очень слабый",
+    "time_gpu": "мгновенно",
+    "time_cluster": "мгновенно",
+    "seconds_gpu": "5.12e-05",
+    "zxcvbn_bits": 2.0
+   },
+   {
+    "category": "Танымал пароль",
+    "example": "qwerty123",
+    "length": "9",
+    "pool": "36",
+    "bits": "8.0",
+    "verdict": "Очень слабый",
+    "time_gpu": "мгновенно",
+    "time_cluster": "мгновенно",
+    "seconds_gpu": "5.12e-05",
+    "zxcvbn_bits": 7.8
+   },
+   {
+    "category": "Туған күн (ККААЖЖЖЖ)",
+    "example": "15031998",
+    "length": "8",
+    "pool": "10",
+    "bits": "15",
+    "verdict": "Очень слабый",
+    "time_gpu": "мгновенно",
+    "time_cluster": "мгновенно",
+    "seconds_gpu": "0.0065536",
+    "zxcvbn_bits": 12.8
+   },
+   {
+    "category": "Телефон нөмірі",
+    "example": "87019583462",
+    "length": "11",
+    "pool": "10",
+    "bits": "27",
+    "verdict": "Очень слабый",
+    "time_gpu": "≈ 27 секунд",
+    "time_cluster": "≈ 3 секунд",
+    "seconds_gpu": "26.8435456",
+    "zxcvbn_bits": 31.3
+   },
+   {
+    "category": "8 цифр (кездейсоқ)",
+    "example": "50418273",
+    "length": "8",
+    "pool": "10",
+    "bits": "26.6",
+    "verdict": "Очень слабый",
+    "time_gpu": "≈ 20 секунд",
+    "time_cluster": "≈ 2 секунд",
+    "seconds_gpu": "20.34360338489867",
+    "zxcvbn_bits": 20.6
+   },
+   {
+    "category": "Сөз + цифрлар",
+    "example": "Aidana2024",
+    "length": "10",
+    "pool": "62",
+    "bits": "31.9",
+    "verdict": "Очень слабый",
+    "time_gpu": "≈ 13 минут",
+    "time_cluster": "≈ 2 минут",
+    "seconds_gpu": "801.4692369479258",
+    "zxcvbn_bits": 27.4
+   },
+   {
+    "category": "Сөз + цифрлар",
+    "example": "almaty777",
+    "length": "9",
+    "pool": "36",
+    "bits": "22.9",
+    "verdict": "Очень слабый",
+    "time_gpu": "≈ 2 секунд",
+    "time_cluster": "мгновенно",
+    "seconds_gpu": "1.5653696034139175",
+    "zxcvbn_bits": 20.5
+   },
+   {
+    "category": "8 кіші әріп (кездейсоқ)",
+    "example": "kvtrmzqa",
+    "length": "8",
+    "pool": "26",
+    "bits": "37.6",
+    "verdict": "Слабый",
+    "time_gpu": "≈ 12 часов",
+    "time_cluster": "≈ 1 часов",
+    "seconds_gpu": "41663.69973227248",
+    "zxcvbn_bits": 26.6
+   },
+   {
+    "category": "8 таңба, аралас",
+    "example": "k7Rm#q2X",
+    "length": "8",
+    "pool": "95",
+    "bits": "52.6",
+    "verdict": "Средний",
+    "time_gpu": "≈ 42 лет",
+    "time_cluster": "≈ 5 лет",
+    "seconds_gpu": "1365236112.8271046",
+    "zxcvbn_bits": 26.6
+   },
+   {
+    "category": "10 таңба, аралас",
+    "example": "Tq8!vL2#pZ",
+    "length": "10",
+    "pool": "95",
+    "bits": "65.7",
+    "verdict": "Надёжный",
+    "time_gpu": "≈ 379 716 лет",
+    "time_cluster": "≈ 47 465 лет",
+    "seconds_gpu": "11986729663072.639",
+    "zxcvbn_bits": 33.2
+   },
+   {
+    "category": "12 таңба, аралас",
+    "example": "Tq8!vL2#pZw4",
+    "length": "12",
+    "pool": "95",
+    "bits": "78.8",
+    "verdict": "Надёжный",
+    "time_gpu": "более миллиона лет",
+    "time_cluster": "более миллиона лет",
+    "seconds_gpu": "1.0524310532487419e+17",
+    "zxcvbn_bits": 39.9
+   },
+   {
+    "category": "Құпия фраза, 4 сөз",
+    "example": "kitap-alma-tau-jol",
+    "length": "18",
+    "pool": "59",
+    "bits": "51.7",
+    "verdict": "Средний",
+    "time_gpu": "≈ 23 лет",
+    "time_cluster": "≈ 3 лет",
+    "seconds_gpu": "731611917.9121484",
+    "zxcvbn_bits": 56.7
+   },
+   {
+    "category": "16 таңба, аралас",
+    "example": "t7#Qm!vR2@pLz9&w",
+    "length": "16",
+    "pool": "95",
+    "bits": "105.1",
+    "verdict": "Очень надёжный",
+    "time_gpu": "более миллиона лет",
+    "time_cluster": "более миллиона лет",
+    "seconds_gpu": "8.695259347794012e+24",
+    "zxcvbn_bits": 53.2
+   },
+   {
+    "category": "20 таңба, аралас",
+    "example": "u2$Hk9!rWq4@Lm7#Zp3x",
+    "length": "20",
+    "pool": "95",
+    "bits": "131.4",
+    "verdict": "Очень надёжный",
+    "time_gpu": "более миллиона лет",
+    "time_cluster": "более миллиона лет",
+    "seconds_gpu": "7.184084400779276e+32",
+    "zxcvbn_bits": 66.4
+   }
+  ],
+  "validation": {
+   "n": 114,
+   "spearman_rho": 0.65,
+   "perm_p": 0.0002,
+   "class_agreement": 0.632,
+   "mean_abs_diff_bits": 14.8,
+   "mean_diff_by_category": {
+    "date": 1.1,
+    "example": 16.9,
+    "keyboard/common": 18.2,
+    "leet": 30.8,
+    "passphrase": -9.1,
+    "phone": -7.1,
+    "random": 18.4,
+    "word+digits": 8.9
+   },
+   "overestimate_share": 0.579,
+   "underestimate_share": 0.132
+  },
+  "worst_over": [
+   {
+    "password": "u2$Hk9!rWq4@Lm7#Zp3x",
+    "category": "example:20 таңба, аралас",
+    "ours": "131.4",
+    "zxcvbn": "66.4"
+   },
+   {
+    "password": "t7#Qm!vR2@pLz9&w",
+    "category": "example:16 таңба, аралас",
+    "ours": "105.1",
+    "zxcvbn": "53.2"
+   },
+   {
+    "password": "N?#9Z3zLIbet6%!U",
+    "category": "random-full",
+    "ours": "105.1",
+    "zxcvbn": "53.2"
+   }
+  ]
+ },
+ "tests": {
+  "per_file": {
+   "test_password_report.py": 22,
+   "test_risk.py": 31,
+   "test_scanner.py": 12,
+   "test_wlanapi.py": 19
+  },
+  "total": 84,
+  "failed": 0,
+  "seconds": 0.26
+ },
+ "code": {
+  "core": 2210,
+  "tests": 514,
+  "experiments": 1198,
+  "modules": {
+   "__init__.py": 8,
+   "demo.py": 54,
+   "gui.py": 423,
+   "knowledge.py": 105,
+   "netsh.py": 58,
+   "password.py": 123,
+   "report.py": 259,
+   "risk.py": 263,
+   "scanner.py": 389,
+   "system_checks.py": 146,
+   "wlanapi.py": 302
+  }
+ },
+ "e1_rows": [
+  {
+   "with_own": {
+    "1": 2.72,
+    "6": 2.42,
+    "11": 3.01
+   },
+   "without_own": {
+    "1": 2.72,
+    "6": 2.42,
+    "11": 2.22
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.72,
+    "6": 3.25,
+    "11": 2.68
+   },
+   "without_own": {
+    "1": 2.72,
+    "6": 3.25,
+    "11": 1.88
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.11,
+    "6": 3.61,
+    "11": 3.95
+   },
+   "without_own": {
+    "1": 2.11,
+    "6": 3.61,
+    "11": 3.16
+   },
+   "best": 1
+  },
+  {
+   "with_own": {
+    "1": 2.41,
+    "6": 3.31,
+    "11": 2.9
+   },
+   "without_own": {
+    "1": 2.41,
+    "6": 3.31,
+    "11": 2.11
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.5,
+    "6": 3.07,
+    "11": 2.76
+   },
+   "without_own": {
+    "1": 2.5,
+    "6": 3.07,
+    "11": 1.99
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.11,
+    "6": 2.42,
+    "11": 2.43
+   },
+   "without_own": {
+    "1": 2.11,
+    "6": 2.42,
+    "11": 1.64
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 1.74,
+    "6": 2.66,
+    "11": 2.84
+   },
+   "without_own": {
+    "1": 1.74,
+    "6": 2.66,
+    "11": 2.05
+   },
+   "best": 1
+  },
+  {
+   "with_own": {
+    "1": 2.07,
+    "6": 1.8,
+    "11": 2.14
+   },
+   "without_own": {
+    "1": 2.07,
+    "6": 1.8,
+    "11": 1.35
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.44,
+    "6": 2.67,
+    "11": 2.2
+   },
+   "without_own": {
+    "1": 2.44,
+    "6": 2.67,
+    "11": 1.42
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.83,
+    "6": 3.62,
+    "11": 3.32
+   },
+   "without_own": {
+    "1": 2.83,
+    "6": 3.62,
+    "11": 2.51
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 3.4,
+    "6": 2.6,
+    "11": 2.7
+   },
+   "without_own": {
+    "1": 3.4,
+    "6": 2.6,
+    "11": 1.89
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.68,
+    "6": 3.19,
+    "11": 2.87
+   },
+   "without_own": {
+    "1": 2.68,
+    "6": 3.19,
+    "11": 2.07
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.64,
+    "6": 3.26,
+    "11": 3.03
+   },
+   "without_own": {
+    "1": 2.64,
+    "6": 3.26,
+    "11": 2.23
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.28,
+    "6": 2.84,
+    "11": 2.1
+   },
+   "without_own": {
+    "1": 2.28,
+    "6": 2.84,
+    "11": 1.3
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 1.88,
+    "6": 2.98,
+    "11": 2.31
+   },
+   "without_own": {
+    "1": 1.88,
+    "6": 2.98,
+    "11": 1.51
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.74,
+    "6": 2.81,
+    "11": 2.48
+   },
+   "without_own": {
+    "1": 2.74,
+    "6": 2.81,
+    "11": 1.67
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.83,
+    "6": 3.19,
+    "11": 2.38
+   },
+   "without_own": {
+    "1": 2.83,
+    "6": 3.19,
+    "11": 1.58
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.02,
+    "6": 3.17,
+    "11": 3.07
+   },
+   "without_own": {
+    "1": 2.02,
+    "6": 3.17,
+    "11": 2.26
+   },
+   "best": 1
+  },
+  {
+   "with_own": {
+    "1": 2.84,
+    "6": 3.0,
+    "11": 3.06
+   },
+   "without_own": {
+    "1": 2.84,
+    "6": 3.0,
+    "11": 2.26
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.71,
+    "6": 2.33,
+    "11": 2.32
+   },
+   "without_own": {
+    "1": 2.71,
+    "6": 2.33,
+    "11": 1.51
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.25,
+    "6": 2.52,
+    "11": 2.22
+   },
+   "without_own": {
+    "1": 2.25,
+    "6": 2.52,
+    "11": 1.41
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.45,
+    "6": 2.52,
+    "11": 2.19
+   },
+   "without_own": {
+    "1": 2.45,
+    "6": 2.52,
+    "11": 1.39
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.35,
+    "6": 3.13,
+    "11": 2.64
+   },
+   "without_own": {
+    "1": 2.35,
+    "6": 3.13,
+    "11": 1.84
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 3.11,
+    "6": 3.29,
+    "11": 3.04
+   },
+   "without_own": {
+    "1": 3.11,
+    "6": 3.29,
+    "11": 2.25
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 3.0,
+    "6": 3.32,
+    "11": 3.27
+   },
+   "without_own": {
+    "1": 3.0,
+    "6": 3.32,
+    "11": 2.46
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.64,
+    "6": 3.05,
+    "11": 2.82
+   },
+   "without_own": {
+    "1": 2.64,
+    "6": 3.05,
+    "11": 2.01
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 3.11,
+    "6": 3.2,
+    "11": 3.04
+   },
+   "without_own": {
+    "1": 3.11,
+    "6": 3.2,
+    "11": 2.25
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.6,
+    "6": 2.84,
+    "11": 2.99
+   },
+   "without_own": {
+    "1": 2.6,
+    "6": 2.84,
+    "11": 2.2
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.77,
+    "6": 2.89,
+    "11": 3.3
+   },
+   "without_own": {
+    "1": 2.77,
+    "6": 2.89,
+    "11": 2.5
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 1.8,
+    "6": 2.34,
+    "11": 2.72
+   },
+   "without_own": {
+    "1": 1.8,
+    "6": 2.34,
+    "11": 1.97
+   },
+   "best": 1
+  },
+  {
+   "with_own": {
+    "1": 2.48,
+    "6": 3.53,
+    "11": 3.01
+   },
+   "without_own": {
+    "1": 2.48,
+    "6": 3.53,
+    "11": 2.21
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 2.55,
+    "6": 3.48,
+    "11": 2.78
+   },
+   "without_own": {
+    "1": 2.55,
+    "6": 3.48,
+    "11": 1.98
+   },
+   "best": 11
+  },
+  {
+   "with_own": {
+    "1": 1.9,
+    "6": 2.32,
+    "11": 3.0
+   },
+   "without_own": {
+    "1": 1.9,
+    "6": 2.32,
+    "11": 2.21
+   },
+   "best": 1
+  },
+  {
+   "with_own": {
+    "1": 2.57,
+    "6": 2.99,
+    "11": 3.39
+   },
+   "without_own": {
+    "1": 2.57,
+    "6": 2.99,
+    "11": 2.59
+   },
+   "best": 1
+  },
+  {
+   "with_own": {
+    "1": 1.94,
+    "6": 3.63,
+    "11": 3.46
+   },
+   "without_own": {
+    "1": 1.94,
+    "6": 3.63,
+    "11": 2.65
+   },
+   "best": 1
+  },
+  {
+   "with_own": {
+    "1": 2.65,
+    "6": 3.31,
+    "11": 3.6
+   },
+   "without_own": {
+    "1": 2.65,
+    "6": 3.31,
+    "11": 2.79
+   },
+   "best": 1
+  }
+ ]
+}

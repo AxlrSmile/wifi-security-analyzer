@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Сырые данные сканирований: содержат настоящие имена соседских сетей (публикуются только
+# анонимизированные копии в experiments/results/, см. experiments/anonymize.py)
+experiments/results_raw/
+
+# Отчёты реальных сканирований (имена сетей, частично MAC-адреса)
+reports/
+
+# Скриншот со списком соседских сетей
+experiments/figures/gui_networks.png
