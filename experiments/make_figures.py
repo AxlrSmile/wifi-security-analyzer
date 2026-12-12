@@ -376,7 +376,7 @@ def main():
     fig_e2(d["e2"])
     fig_e1(d["e1_rows"], d["e1"]["own_channel"])
     fig_password(d["passwords"]["rows"])
-    rows = list(csv.DictReader((RES / "password_validation.csv").open(encoding="utf-8-sig"), delimiter=";"))
+    rows = list(csv.DictReader((RES / "password_validation_dev.csv").open(encoding="utf-8-sig"), delimiter=";"))
     fig_pw_validation(rows)
     fig_architecture()
     fig_method()

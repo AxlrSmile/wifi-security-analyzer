@@ -102,8 +102,15 @@ def cls(bits):
 
 
 def main():
-    rng = random.Random(2026)
-    items = [("example:" + c, p) for c, p in SAMPLES] + synthetic(rng)
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--seed", type=int, default=2026)
+    ap.add_argument("--tag", default="", help="суффикс файлов результатов, например dev или holdout")
+    ap.add_argument("--no-examples", action="store_true", help="без 14 примеров (для отложенной выборки)")
+    args = ap.parse_args()
+    rng = random.Random(args.seed)
+    items = ([] if args.no_examples else [("example:" + c, p) for c, p in SAMPLES]) + synthetic(rng)
     rows = []
     for cat, pw in items:
         ours = analyze(pw)["bits"]
@@ -125,11 +132,13 @@ def main():
                "overestimate_share": round(sum(1 for r in rows if r["diff"] > 5) / len(rows), 3),
                "underestimate_share": round(sum(1 for r in rows if r["diff"] < -5) / len(rows), 3)}
     out = ROOT / "experiments" / "results"
-    with (out / "password_validation.csv").open("w", newline="", encoding="utf-8-sig") as f:
+    suffix = f"_{args.tag}" if args.tag else ""
+    summary["seed"] = args.seed
+    with (out / f"password_validation{suffix}.csv").open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter=";")
         w.writeheader()
         w.writerows(rows)
-    (out / "password_validation.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    (out / f"password_validation{suffix}.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 
 

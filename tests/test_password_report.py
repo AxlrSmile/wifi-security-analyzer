@@ -50,6 +50,21 @@ def test_passphrase_scored_by_words():
     assert any("слов" in n for n in r["notes"])
 
 
+@pytest.mark.parametrize("pw", ["1q2w3e4r5t", "qwertyuiop", "zaq12wsx", "1qaz2wsx3edc"])
+def test_keyboard_walks_are_weak(pw):
+    assert password.analyze(pw)["bits"] < 30
+
+
+def test_leet_dictionary_word_is_weak():
+    r = password.analyze("S@msung^")
+    assert r["bits"] < 30 and any("leet" in n for n in r["notes"])
+
+
+def test_random_string_is_not_a_walk():
+    assert password.keyboard_walk_len("k7Rm#q2X") < 6
+    assert password.analyze("k7Rm#q2X")["bits"] > 50
+
+
 def test_entropy_grows_with_length():
     assert password.analyze("Xk9#mP2!qa").get("bits") < password.analyze("Xk9#mP2!qaZ7$").get("bits")
 

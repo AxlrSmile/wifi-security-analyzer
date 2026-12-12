@@ -1238,6 +1238,26 @@
   ],
   "validation": {
    "n": 114,
+   "spearman_rho": 0.783,
+   "perm_p": 0.0002,
+   "class_agreement": 0.693,
+   "mean_abs_diff_bits": 13.1,
+   "mean_diff_by_category": {
+    "date": 1.1,
+    "example": 16.9,
+    "keyboard/common": 8.3,
+    "leet": 11.6,
+    "passphrase": -9.1,
+    "phone": -7.1,
+    "random": 18.4,
+    "word+digits": 8.9
+   },
+   "overestimate_share": 0.579,
+   "underestimate_share": 0.132,
+   "seed": 2026
+  },
+  "validation_v1": {
+   "n": 114,
    "spearman_rho": 0.65,
    "perm_p": 0.0002,
    "class_agreement": 0.632,
@@ -1255,6 +1275,70 @@
    "overestimate_share": 0.579,
    "underestimate_share": 0.132
   },
+  "validation_holdout": {
+   "n": 100,
+   "spearman_rho": 0.797,
+   "perm_p": 0.0002,
+   "class_agreement": 0.68,
+   "mean_abs_diff_bits": 12.3,
+   "mean_diff_by_category": {
+    "date": 1.1,
+    "keyboard/common": 8.3,
+    "leet": 8.2,
+    "passphrase": -13.6,
+    "phone": -5.6,
+    "random": 17.6,
+    "word+digits": 9.1
+   },
+   "overestimate_share": 0.55,
+   "underestimate_share": 0.16,
+   "seed": 2027
+  },
+  "changed": [
+   {
+    "password": "1q2w3e4r5t",
+    "category": "keyboard/common",
+    "v1": 51.7,
+    "v2": 21.4,
+    "zxcvbn": 8.2
+   },
+   {
+    "password": "qwerty12345",
+    "category": "keyboard/common",
+    "v1": 45.5,
+    "v2": 18.4,
+    "zxcvbn": 10.3
+   },
+   {
+    "password": "S@msung^",
+    "category": "leet",
+    "v1": 51.3,
+    "v2": 24.6,
+    "zxcvbn": 14.3
+   },
+   {
+    "password": "S@msung_",
+    "category": "leet",
+    "v1": 51.3,
+    "v2": 24.6,
+    "zxcvbn": 14.3
+   },
+   {
+    "password": "zaq12wsx",
+    "category": "keyboard/common",
+    "v1": 41.4,
+    "v2": 18.2,
+    "zxcvbn": 8.9
+   },
+   {
+    "password": "M0nkey%",
+    "category": "leet",
+    "v1": 46.0,
+    "v2": 24.6,
+    "zxcvbn": 13.5
+   }
+  ],
+  "changed_n": 8,
   "worst_over": [
    {
     "password": "u2$Hk9!rWq4@Lm7#Zp3x",
@@ -1278,26 +1362,28 @@
  },
  "tests": {
   "per_file": {
-   "test_password_report.py": 22,
+   "test_i18n.py": 19,
+   "test_password_report.py": 28,
    "test_risk.py": 31,
    "test_scanner.py": 12,
    "test_wlanapi.py": 19
   },
-  "total": 84,
+  "total": 109,
   "failed": 0,
-  "seconds": 0.26
+  "seconds": 0.27
  },
  "code": {
-  "core": 2210,
-  "tests": 514,
-  "experiments": 1198,
+  "core": 2613,
+  "tests": 614,
+  "experiments": 1246,
   "modules": {
    "__init__.py": 8,
    "demo.py": 54,
-   "gui.py": 423,
+   "gui.py": 467,
+   "i18n.py": 299,
    "knowledge.py": 105,
    "netsh.py": 58,
-   "password.py": 123,
+   "password.py": 183,
    "report.py": 259,
    "risk.py": 263,
    "scanner.py": 389,

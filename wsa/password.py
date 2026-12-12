@@ -25,6 +25,50 @@ SEQUENCES = ["0123456789", "abcdefghijklmnopqrstuvwxyz", "qwertyuiop", "asdfghjk
              "йцукенгшщзхъ", "фывапролджэ", "ячсмитьбю"]
 
 
+# Частые слова в паролях (англ., транслит каз./рус., имена, бренды) — небольшой встроенный словарь.
+WORDS = set("""
+password admin welcome internet wifi home family love lovely angel dragon monkey master shadow sunshine
+summer winter spring autumn football soccer hockey baseball princess prince superman batman killer hello
+freedom flower secret letmein qwerty iloveyou samsung apple nokia huawei xiaomi google yandex router
+almaty astana shymkent karaganda aktobe kazakh kazakhstan qazaq qazaqstan aidana dana arman aruzhan nurlan
+ainur baurzhan asel aigerim dias daniyar erlan madina saule zhanna asylzhan alibek nursultan marat
+kitap alma dala tau jol ata ana bala ui dos kun ai zhuldyz batyr arulym zhanym
+parol privet lubov sonce kotik zayka solnce masha sasha natasha dima maksim andrey sergey olga elena
+""".split())
+LEET = str.maketrans({"@": "a", "4": "a", "0": "o", "1": "i", "!": "i", "3": "e", "5": "s", "$": "s",
+                      "7": "t", "9": "g", "8": "b", "|": "l"})
+
+# Раскладка QWERTY для поиска «прогулок» по клавиатуре (1q2w3e, qwerty, zaq12wsx, 1qaz2wsx …)
+_ROWS = ["1234567890-=", "qwertyuiop[]", "asdfghjkl;'", "zxcvbnm,./"]
+_POS = {ch: (r, c) for r, row in enumerate(_ROWS) for c, ch in enumerate(row)}
+
+
+def _adjacent(a: str, b: str) -> bool:
+    if a not in _POS or b not in _POS:
+        return False
+    (r1, c1), (r2, c2) = _POS[a], _POS[b]
+    if r1 == r2:
+        return abs(c1 - c2) == 1
+    if abs(r1 - r2) == 1:  # ряды сдвинуты: клавиша ниже-левее/ниже-правее
+        return (c2 - c1) in ((0, -1) if r2 > r1 else (0, 1))
+    return False
+
+
+def keyboard_walk_len(pw: str) -> int:
+    """Число символов пароля, входящих в отрезки из ≥ 3 подряд идущих соседних клавиш
+    (по горизонтали и по диагонали между рядами, поэтому 1q2w3e и zaq12wsx тоже распознаются)."""
+    s = pw.lower()
+    total, i = 0, 0
+    while i < len(s):
+        j = i
+        while j + 1 < len(s) and (_adjacent(s[j], s[j + 1]) or _adjacent(s[j + 1], s[j])):
+            j += 1
+        if j - i + 1 >= 3:
+            total += j - i + 1
+        i = j + 1
+    return total
+
+
 def _has_sequence(pw: str, length: int = 4) -> bool:
     low = pw.lower()
     for seq in SEQUENCES:
@@ -85,6 +129,22 @@ def analyze(pw: str) -> dict:
     if re.fullmatch(r"[A-Za-zА-Яа-яЁё]{3,}\d{1,4}[!@#.]?", pw):
         bits = min(bits, math.log2(100_000) + 2 + sum(c.isdigit() for c in pw) * math.log2(10))
         notes.append("Слово + цифры — типичный шаблон, его проверяют словарные атаки с правилами.")
+    # слово из словаря, возможно с заменами «leet» (S@msung, P4ssw0rd) и хвостом из цифр/символов
+    m = re.fullmatch(r"(.*?[A-Za-z@$|].*?)([\d!@#$%^&*?_.\-]{0,6})", pw)
+    if m and len(m.group(1)) >= 3:
+        core, tail = m.group(1), m.group(2)
+        norm = core.lower().translate(LEET)
+        if norm in WORDS or norm in COMMON:
+            subs = sum(1 for a, b in zip(core.lower(), norm) if a != b)
+            tail_bits = sum(math.log2(10) if ch.isdigit() else 5 for ch in tail)
+            bits = min(bits, math.log2(100_000) + 2 + subs + tail_bits)
+            notes.append("Словарное слово" + (" с заменами букв на символы (leet)" if subs else "") +
+                         " — такие варианты перебираются словарными атаками с правилами в первую очередь.")
+    # «прогулка» по соседним клавишам: 1q2w3e4r, qwerty, zaq12wsx
+    walk = keyboard_walk_len(pw)
+    if walk >= 6 and walk >= 0.7 * length:
+        bits = min(bits, math.log2(47) + walk * math.log2(3) + (length - walk) * math.log2(max(pool, 10)))
+        notes.append("Пароль — последовательность соседних клавиш: такие шаблоны есть во всех словарях подбора.")
     if re.search(r"(.)\1{2,}", pw):
         bits *= 0.8
         notes.append("Есть повторяющиеся символы подряд.")

@@ -234,13 +234,24 @@ def pilot(own_ssid: str | None):
 
 def passwords():
     rows = list(csv.DictReader((RES / "password_experiment.csv").open(encoding="utf-8-sig"), delimiter=";"))
-    val = json.loads((RES / "password_validation.json").read_text(encoding="utf-8"))
-    vrows = list(csv.DictReader((RES / "password_validation.csv").open(encoding="utf-8-sig"), delimiter=";"))
+    # v1 — первая версия оценщика (до доработки), dev — текущая версия на том же наборе (seed 2026),
+    # holdout — текущая версия на новом наборе (seed 2027), который не использовался при доработке
+    val = json.loads((RES / "password_validation_dev.json").read_text(encoding="utf-8"))
+    val_v1 = json.loads((RES / "password_validation_v1.json").read_text(encoding="utf-8"))
+    val_ho = json.loads((RES / "password_validation_holdout.json").read_text(encoding="utf-8"))
+    vrows = list(csv.DictReader((RES / "password_validation_dev.csv").open(encoding="utf-8-sig"), delimiter=";"))
+    v1rows = {r["password"]: r for r in csv.DictReader((RES / "password_validation_v1.csv").open(encoding="utf-8-sig"),
+                                                         delimiter=";")}
     zx = {r["password"]: float(r["zxcvbn_bits"]) for r in vrows}
     for r in rows:
         r["zxcvbn_bits"] = zx.get(r["example"])
     worst = sorted(vrows, key=lambda r: -float(r["diff"]))[:3]
-    return {"rows": rows, "validation": val,
+    fixed = [{"password": r["password"], "category": r["category"], "v1": float(v1rows[r["password"]]["ours_bits"]),
+              "v2": float(r["ours_bits"]), "zxcvbn": float(r["zxcvbn_bits"])}
+             for r in vrows if r["password"] in v1rows
+             and abs(float(v1rows[r["password"]]["ours_bits"]) - float(r["ours_bits"])) >= 5]
+    return {"rows": rows, "validation": val, "validation_v1": val_v1, "validation_holdout": val_ho,
+            "changed": sorted(fixed, key=lambda x: x["v2"] - x["v1"])[:6], "changed_n": len(fixed),
             "worst_over": [{"password": r["password"], "category": r["category"], "ours": r["ours_bits"],
                             "zxcvbn": r["zxcvbn_bits"]} for r in worst]}
 
